@@ -2,6 +2,16 @@
   "manifest_version": 2,
   "id": "tegriaportalexperiment",
   "title": "TegriaPortalExperiment",
-  "root_osn_id": "",
-  "osns": []
+  "root_osn_id": "18c32cbd-9956-4f09-b0a9-06b814b52751.osn",
+  "osns": [
+    {
+      "id": "18c32cbd-9956-4f09-b0a9-06b814b52751.osn",
+      "path": "18c32cbd-9956-4f09-b0a9-06b814b52751.osn.yaml",
+      "graph": {
+        "parent_osn_ids": [],
+        "child_osn_ids": [],
+        "standard_ancestor_osn_ids": []
+      }
+    }
+  ]
 }

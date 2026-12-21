@@ -1,0 +1,33 @@
+id: 18c32cbd-9956-4f09-b0a9-06b814b52751.osn
+title: 'Tegria Portal: Self-Contained HTML Gateway'
+owner: Ram
+output_spec: >-
+  A single HTML file serves as Tegria's portal. The file contains all markup, JavaScript, and CSS
+  embedded directly—no external dependencies, CDNs, or remote resources. When accessed via the
+  Tegria.ai URL, the application loads immediately in the browser.
+
+
+  The interface presents a functional gateway to Tegria with responsive design that adapts to
+  desktop, tablet, and mobile screens. Navigation is clear and intuitive, guiding users through the
+  portal's primary entry points.
+
+
+  All code resides in one self-contained file, enabling direct deployment without build steps or
+  external configuration. The portal is a valid, working HTML document that functions completely
+  when served at the Tegria.ai URL. Styling and interactivity are fully operational within the
+  single file, with no missing components or broken links. Fast loading is guaranteed by the absence
+  of external network calls.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The portal page loaded in the browser at the Tegria.ai URL, displaying the responsive
+      interface with clear navigation elements and gateway content, confirming the single HTML file
+      loads immediately without external dependencies.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: 18c32cbd-9956-4f09-b0a9-06b814b52751.osn
